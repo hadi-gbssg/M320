@@ -1,10 +1,33 @@
-﻿namespace ConsoleApp1
+﻿using System;
+
+namespace ConsoleApp1
 {
     internal class Program
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            Console.Write("Wie viele Zahlen? ");
+            int n = int.Parse(Console.ReadLine() ?? "0");
+
+            int[] zahlen = new int[n];
+            MyMath.leseArrayein(zahlen);
+
+            Console.WriteLine($"Mittelwert: {MyMath.mittelwert(zahlen):F2}");
+            int min = zahlen[0];
+            int max = zahlen[0];
+            for (int i = 1; i < zahlen.Length; i++)
+            {
+                min = MyMath.kleinsterwert(min, zahlen[i]);
+                max = MyMath.groessterwert(max, zahlen[i]);
+            }
+
+            Console.WriteLine($"Kleinster: {min}");
+            Console.WriteLine($"Grösster:  {max}");
+
+            // Beispiel ggT/kgV (optional)
+            int a = MyMath.ReadInt("a: ");
+            int b = MyMath.ReadInt("b: ");
+            MyMath.showResult(a, b);
         }
     }
 }

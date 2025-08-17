@@ -12,3 +12,4 @@ C:\Users\Hadi Toufayli\source\repos\hadi-gbssg\M320\ConsoleApp_001\ConsoleApp1\o
 C:\Users\Hadi Toufayli\source\repos\hadi-gbssg\M320\ConsoleApp_001\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.pdb
 C:\Users\Hadi Toufayli\source\repos\hadi-gbssg\M320\ConsoleApp_001\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.genruntimeconfig.cache
 C:\Users\Hadi Toufayli\source\repos\hadi-gbssg\M320\ConsoleApp_001\ConsoleApp1\obj\Debug\net8.0\ref\ConsoleApp1.dll
+C:\Users\Hadi Toufayli\source\repos\hadi-gbssg\M320\ConsoleApp_001\ConsoleApp1\obj\Debug\net8.0\ConsoleApp1.sourcelink.json
