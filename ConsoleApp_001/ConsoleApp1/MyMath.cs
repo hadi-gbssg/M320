@@ -79,10 +79,31 @@ namespace ConsoleApp1
             }
         }
 
-        public static int swapvariable()
+        public static int swapVariable(int x, int y)
         {
-
+            int temp = x;
+            x = y;
+            y = temp;
+            return x;
         }
+
+        public static int[] reverseArray(int[] array)
+        {
+            
+            int[] reversedArray = new int[array.Length];
+            for (int i = 0; i < array.Length; i++)
+            {
+                reversedArray[i] = array[array.Length - 1 - i];
+            }
+            return reversedArray;
+        }
+
+        public static int[] SortArray(int[] array)
+        {
+            Array.Sort(array);  
+            return array;
+        }
+
 
         public static int kleinsterwert(int x, int y)
         {

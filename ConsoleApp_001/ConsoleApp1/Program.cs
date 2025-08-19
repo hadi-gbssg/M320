@@ -24,10 +24,15 @@ namespace ConsoleApp1
             Console.WriteLine($"Kleinster: {min}");
             Console.WriteLine($"Grösster:  {max}");
 
-            // Beispiel ggT/kgV (optional)
             int a = MyMath.ReadInt("a: ");
             int b = MyMath.ReadInt("b: ");
             MyMath.showResult(a, b);
+
+            zahlen = MyMath.reverseArray(zahlen);
+            Console.WriteLine("Umgekehrtes Array: " + string.Join(", ", zahlen));
+
+            zahlen = MyMath.SortArray(zahlen);
+            Console.WriteLine("Sortiertes Array: " + string.Join(", ", zahlen));
         }
     }
 }
